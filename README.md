@@ -109,3 +109,6 @@ MIT — see [LICENSE](LICENSE).
 ## Author
 
 **Ahmed Mossad** — Data Science & AI, Zewail City
+
+- GitHub: [@ahmedm0ssad](https://github.com/ahmedm0ssad)
+- LinkedIn: [Ahmed Mossad](https://linkedin.com/in/ahmed-mossad-4528202b2)
